@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T21:51:26+00:00",
+  "checked_at": "2026-12-05T03:25:27+00:00",
   "items": [
     {
       "symbol": "USD/BRL",
@@ -24,23 +24,23 @@
     {
       "symbol": "IBOV",
       "label": "Ibovespa · B3",
-      "value": "170.284,48",
-      "price": 170284.484375,
+      "value": "170.285,00",
+      "price": 170285.0,
       "currency": "",
-      "change": -0.25,
+      "change": -0.24,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-04T13:00:00+00:00",
-      "status": "último ponto diário (pode ser parcial)",
+      "status": "último fechamento disponível",
       "stale": false
     },
     {
       "symbol": "BRENT",
       "label": "Petróleo Brent (futuro)",
-      "value": "US$ 91,47",
-      "price": 91.47000122070312,
+      "value": "US$ 91,44",
+      "price": 91.44000244140625,
       "currency": "US$",
-      "change": -1.58,
+      "change": -1.61,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-04T05:00:00+00:00",
@@ -76,13 +76,13 @@
     {
       "symbol": "BTC/USD",
       "label": "Bitcoin",
-      "value": "US$ 47.967,65",
-      "price": 47967.65,
+      "value": "US$ 44.268,39",
+      "price": 44268.39,
       "currency": "US$",
-      "change": -10.61,
+      "change": -14.77,
       "change_period": "24h",
       "source": "Coinbase Exchange",
-      "asof": "2026-12-04T21:51:26+00:00",
+      "asof": "2026-12-05T03:25:27+00:00",
       "status": "cotação 24h/7",
       "stale": false
     }
