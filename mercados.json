@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T20:49:31+00:00",
+  "checked_at": "2026-12-06T02:08:13+00:00",
   "items": [
     {
       "symbol": "USD/BRL",
@@ -76,13 +76,13 @@
     {
       "symbol": "BTC/USD",
       "label": "Bitcoin",
-      "value": "US$ 43.100,38",
-      "price": 43100.38,
+      "value": "US$ 43.698,05",
+      "price": 43698.05,
       "currency": "US$",
-      "change": -11.51,
+      "change": -0.53,
       "change_period": "24h",
       "source": "Coinbase Exchange",
-      "asof": "2026-12-05T20:49:31+00:00",
+      "asof": "2026-12-06T02:08:13+00:00",
       "status": "cotação 24h/7",
       "stale": false
     }
