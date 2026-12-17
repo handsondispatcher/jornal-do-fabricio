@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T21:53:37+00:00",
+  "checked_at": "2026-12-17T02:06:11+00:00",
   "items": [
     {
       "symbol": "USD/BRL",
@@ -37,13 +37,13 @@
     {
       "symbol": "BRENT",
       "label": "Petróleo Brent (futuro)",
-      "value": "US$ 84,90",
-      "price": 84.9000015258789,
+      "value": "US$ 85,37",
+      "price": 85.37000274658203,
       "currency": "US$",
-      "change": 2.08,
+      "change": -0.94,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
-      "asof": "2026-12-16T05:00:00+00:00",
+      "asof": "2026-12-17T01:55:19+00:00",
       "status": "último ponto diário (pode ser parcial)",
       "stale": false
     },
@@ -76,13 +76,13 @@
     {
       "symbol": "BTC/USD",
       "label": "Bitcoin",
-      "value": "US$ 43.957,54",
-      "price": 43957.54,
+      "value": "US$ 44.846,75",
+      "price": 44846.75,
       "currency": "US$",
-      "change": -2.7,
+      "change": 0.14,
       "change_period": "24h",
       "source": "Coinbase Exchange",
-      "asof": "2026-12-16T21:53:37+00:00",
+      "asof": "2026-12-17T02:06:11+00:00",
       "status": "cotação 24h/7",
       "stale": false
     }
