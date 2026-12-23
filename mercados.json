@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T15:57:29+00:00",
+  "checked_at": "2026-12-23T21:11:56+00:00",
   "items": [
     {
       "symbol": "USD/BRL",
@@ -24,10 +24,10 @@
     {
       "symbol": "IBOV",
       "label": "Ibovespa · B3",
-      "value": "165.921,00",
-      "price": 165921.0,
+      "value": "166.816,09",
+      "price": 166816.09375,
       "currency": "",
-      "change": -0.88,
+      "change": -0.34,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-23T13:00:00+00:00",
@@ -37,10 +37,10 @@
     {
       "symbol": "BRENT",
       "label": "Petróleo Brent (futuro)",
-      "value": "US$ 88,23",
-      "price": 88.2300033569336,
+      "value": "US$ 88,53",
+      "price": 88.52999877929688,
       "currency": "US$",
-      "change": -6.04,
+      "change": -5.72,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-23T05:00:00+00:00",
@@ -50,10 +50,10 @@
     {
       "symbol": "S&P 500",
       "label": "S&P 500",
-      "value": "7.321,38",
-      "price": 7321.3798828125,
+      "value": "7.378,44",
+      "price": 7378.43994140625,
       "currency": "",
-      "change": -0.38,
+      "change": 0.4,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-23T14:30:00+00:00",
@@ -63,10 +63,10 @@
     {
       "symbol": "NASDAQ",
       "label": "Nasdaq Composite",
-      "value": "24.789,81",
-      "price": 24789.8125,
+      "value": "25.028,96",
+      "price": 25028.962890625,
       "currency": "",
-      "change": -0.91,
+      "change": 0.05,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-23T14:30:00+00:00",
@@ -76,13 +76,13 @@
     {
       "symbol": "BTC/USD",
       "label": "Bitcoin",
-      "value": "US$ 46.515,66",
-      "price": 46515.66,
+      "value": "US$ 46.830,94",
+      "price": 46830.94,
       "currency": "US$",
-      "change": 2.2,
+      "change": -2.4,
       "change_period": "24h",
       "source": "Coinbase Exchange",
-      "asof": "2026-12-23T15:57:29+00:00",
+      "asof": "2026-12-23T21:11:56+00:00",
       "status": "cotação 24h/7",
       "stale": false
     }
