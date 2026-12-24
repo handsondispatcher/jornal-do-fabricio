@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T21:11:56+00:00",
+  "checked_at": "2026-12-24T01:43:02+00:00",
   "items": [
     {
       "symbol": "USD/BRL",
@@ -24,10 +24,10 @@
     {
       "symbol": "IBOV",
       "label": "Ibovespa · B3",
-      "value": "166.816,09",
-      "price": 166816.09375,
+      "value": "166.987,44",
+      "price": 166987.4375,
       "currency": "",
-      "change": -0.34,
+      "change": 0.63,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-23T13:00:00+00:00",
@@ -37,13 +37,13 @@
     {
       "symbol": "BRENT",
       "label": "Petróleo Brent (futuro)",
-      "value": "US$ 88,53",
-      "price": 88.52999877929688,
+      "value": "US$ 88,44",
+      "price": 88.44000244140625,
       "currency": "US$",
-      "change": -5.72,
+      "change": -2.44,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
-      "asof": "2026-12-23T05:00:00+00:00",
+      "asof": "2026-12-24T01:32:19+00:00",
       "status": "último ponto diário (pode ser parcial)",
       "stale": false
     },
@@ -53,7 +53,7 @@
       "value": "7.378,44",
       "price": 7378.43994140625,
       "currency": "",
-      "change": 0.4,
+      "change": 0.82,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-23T14:30:00+00:00",
@@ -66,7 +66,7 @@
       "value": "25.028,96",
       "price": 25028.962890625,
       "currency": "",
-      "change": 0.05,
+      "change": 1.14,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-23T14:30:00+00:00",
@@ -76,13 +76,13 @@
     {
       "symbol": "BTC/USD",
       "label": "Bitcoin",
-      "value": "US$ 46.830,94",
-      "price": 46830.94,
+      "value": "US$ 47.067,01",
+      "price": 47067.01,
       "currency": "US$",
-      "change": -2.4,
+      "change": -0.21,
       "change_period": "24h",
       "source": "Coinbase Exchange",
-      "asof": "2026-12-23T21:11:56+00:00",
+      "asof": "2026-12-24T01:43:02+00:00",
       "status": "cotação 24h/7",
       "stale": false
     }
