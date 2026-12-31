@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T02:16:13+00:00",
+  "checked_at": "2026-12-31T09:44:36+00:00",
   "items": [
     {
       "symbol": "USD/BRL",
@@ -24,26 +24,26 @@
     {
       "symbol": "IBOV",
       "label": "Ibovespa · B3",
-      "value": "168.104,05",
-      "price": 168104.046875,
+      "value": "168.104,00",
+      "price": 168104.0,
       "currency": "",
       "change": -0.07,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-30T13:00:00+00:00",
-      "status": "último ponto diário (pode ser parcial)",
+      "status": "último fechamento disponível",
       "stale": false
     },
     {
       "symbol": "BRENT",
       "label": "Petróleo Brent (futuro)",
-      "value": "US$ 86,50",
-      "price": 86.5,
+      "value": "US$ 88,89",
+      "price": 88.88999938964844,
       "currency": "US$",
-      "change": -0.61,
+      "change": 2.14,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
-      "asof": "2026-12-31T02:04:30+00:00",
+      "asof": "2026-12-31T05:00:00+00:00",
       "status": "último ponto diário (pode ser parcial)",
       "stale": false
     },
@@ -57,32 +57,32 @@
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-30T14:30:00+00:00",
-      "status": "último ponto diário (pode ser parcial)",
+      "status": "último fechamento disponível",
       "stale": false
     },
     {
       "symbol": "NASDAQ",
       "label": "Nasdaq Composite",
       "value": "24.729,82",
-      "price": 24729.818359375,
+      "price": 24729.8203125,
       "currency": "",
       "change": -0.83,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-30T14:30:00+00:00",
-      "status": "último ponto diário (pode ser parcial)",
+      "status": "último fechamento disponível",
       "stale": false
     },
     {
       "symbol": "BTC/USD",
       "label": "Bitcoin",
-      "value": "US$ 50.866,84",
-      "price": 50866.84,
+      "value": "US$ 50.810,49",
+      "price": 50810.49,
       "currency": "US$",
-      "change": 5.59,
+      "change": 4.52,
       "change_period": "24h",
       "source": "Coinbase Exchange",
-      "asof": "2026-12-31T02:16:13+00:00",
+      "asof": "2026-12-31T09:44:36+00:00",
       "status": "cotação 24h/7",
       "stale": false
     }
