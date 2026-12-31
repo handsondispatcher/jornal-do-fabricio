@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T17:44:21+00:00",
+  "checked_at": "2026-12-31T23:15:11+00:00",
   "items": [
     {
       "symbol": "USD/BRL",
@@ -37,10 +37,10 @@
     {
       "symbol": "BRENT",
       "label": "Petróleo Brent (futuro)",
-      "value": "US$ 89,99",
-      "price": 89.98999786376953,
+      "value": "US$ 90,26",
+      "price": 90.26000213623047,
       "currency": "US$",
-      "change": 3.4,
+      "change": 3.71,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-31T05:00:00+00:00",
@@ -50,10 +50,10 @@
     {
       "symbol": "S&P 500",
       "label": "S&P 500",
-      "value": "7.221,15",
-      "price": 7221.14990234375,
+      "value": "7.265,61",
+      "price": 7265.60986328125,
       "currency": "",
-      "change": -1.5,
+      "change": -0.9,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-31T14:30:00+00:00",
@@ -63,10 +63,10 @@
     {
       "symbol": "NASDAQ",
       "label": "Nasdaq Composite",
-      "value": "24.292,39",
-      "price": 24292.39453125,
+      "value": "24.493,17",
+      "price": 24493.16796875,
       "currency": "",
-      "change": -1.77,
+      "change": -0.96,
       "change_period": "comparação entre pontos diários",
       "source": "Yahoo Finance (indicativo)",
       "asof": "2026-12-31T14:30:00+00:00",
@@ -76,13 +76,13 @@
     {
       "symbol": "BTC/USD",
       "label": "Bitcoin",
-      "value": "US$ 49.169,21",
-      "price": 49169.21,
+      "value": "US$ 49.240,97",
+      "price": 49240.97,
       "currency": "US$",
-      "change": 1.68,
+      "change": -1.42,
       "change_period": "24h",
       "source": "Coinbase Exchange",
-      "asof": "2026-12-31T17:44:21+00:00",
+      "asof": "2026-12-31T23:15:11+00:00",
       "status": "cotação 24h/7",
       "stale": false
     }
